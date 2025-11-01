@@ -1,10 +1,12 @@
 ### 🧱 프로젝트 개요
 
-1. [ERD 구조](https://github.com/nb02-codi-it-team1/Codi-It-backend/wiki/ERD-%EA%B5%AC%EC%A1%B0)
+1. [브랜치 전략](https://github.com/nb02-codi-it-team1/Codi-It-backend/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 
-2. [기술 스택](https://github.com/nb02-codi-it-team1/Codi-It-backend/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+2. [ERD 구조](https://github.com/nb02-codi-it-team1/Codi-It-backend/wiki/ERD-%EA%B5%AC%EC%A1%B0)
 
-3. [디렉토리 구조](https://github.com/nb02-codi-it-team1/Codi-It-backend/wiki/%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0)
+3. [기술 스택](https://github.com/nb02-codi-it-team1/Codi-It-backend/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+
+4. [디렉토리 구조](https://github.com/nb02-codi-it-team1/Codi-It-backend/wiki/%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0)
 
 ### 🤝 협업 규칙
 
